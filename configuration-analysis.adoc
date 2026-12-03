@@ -190,7 +190,7 @@ Cost optimization helps you get the most value for your business while keeping c
 
 * *Cold data tiering* 
 +
-Enable cold data tiering to reduce SSD storage tier utilization. Apply a tiering policy to every volume focused on general data storage. For database volumes other than SAP HANA primary volumes, enable cold data tiering where appropriate. Use the "None" tiering policy for SAP HANA data, log, and shared volumes so active database data stays on high-performance storage. FSx for ONTAP continuously scans the data for cold data and moves it to the capacity pool tier without disruption. 
+Enable cold data tiering to reduce SSD storage tier utilization. Apply a tiering policy to every volume focused on general data storage. For database volumes other than SAP HANA primary volumes, enable cold data tiering where appropriate. Use the "None" tiering policy for SAP HANA data, log, and shared volumes so active database data stays on high-performance storage. FSx for ONTAP continuously scans the data for cold data and moves it to the capacity pool tier without disruption.  
 
 * *Storage efficiencies* 
 +
